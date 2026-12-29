@@ -1,0 +1,16 @@
+1 1 max Lipschitz ratio 1.000000 max|err-envelope| 6.66e-16
+1 2 max Lipschitz ratio 2.000000 max|err-envelope| 8.88e-16
+1 5 max Lipschitz ratio 5.000000 max|err-envelope| 8.88e-16
+1 20 max Lipschitz ratio 20.000000 max|err-envelope| 8.88e-16
+2 1 max Lipschitz ratio 1.000000 max|err-envelope| 6.66e-16
+2 2 max Lipschitz ratio 2.000000 max|err-envelope| 8.88e-16
+2 5 max Lipschitz ratio 5.000000 max|err-envelope| 8.88e-16
+2 20 max Lipschitz ratio 20.000000 max|err-envelope| 8.88e-16
+3 1 max Lipschitz ratio 1.000000 max|err-envelope| 8.88e-16
+3 2 max Lipschitz ratio 1.999999 max|err-envelope| 8.88e-16
+3 5 max Lipschitz ratio 4.999998 max|err-envelope| 8.88e-16
+3 20 max Lipschitz ratio 19.999904 max|err-envelope| 8.88e-16
+5 1 max Lipschitz ratio 1.000000 max|err-envelope| 6.66e-16
+5 2 max Lipschitz ratio 1.999019 max|err-envelope| 8.88e-16
+5 5 max Lipschitz ratio 4.995964 max|err-envelope| 8.88e-16
+5 20 max Lipschitz ratio 19.917714 max|err-envelope| 6.66e-16
