@@ -9,7 +9,7 @@
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations},pdfauthor={Anup Kumar}}
 
-\newcommand{\archivedoi}{\url{https://doi.org/10.5281/zenodo.25750241}}
+\newcommand{\archivedoi}{\url{https://doi.org/10.5281/zenodo.25800105}}
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -33,7 +33,7 @@
 \author{Anup Kumar\\[2pt]
 \normalsize Independent researcher\\
 \normalsize \url{https://github.com/akz4ol}}
-\date{29 December 2026\\[4pt]\small Preprint, not peer reviewed}
+\date{Version 2, 30 December 2026\\[4pt]\small Preprint, not peer reviewed. First version: 29 December 2026}
 
 \begin{document}
 \maketitle
@@ -93,12 +93,13 @@ The largest error was studied in~\cite{batson,ks1,ks2}. Paluzo-Hidalgo and Ike~\
 atlas, and van Hulst et al.~\cite{vae} change the latent topology. Adams et al.~\cite{disc} quantify the discontinuity
 of injective maps into $\R^d$, which concerns discontinuous encoders, while we ask what continuous ones must pay. For rotations, Zhou et
 al.~\cite{zhou} recall that $\SO(3)$ embeds in $\R^5$ and not in $\R^4$, and give a linear code with six features and a
-nonlinear one with five. Hopf~\cite{hopf} constructed Euclidean models of projective spaces from symmetric bilinear forms.
+nonlinear one with five. Hopf~\cite{hopf} had already embedded $\R P^3$ in $\R^5$ in 1940: he normalises a system of six symmetric bilinear forms on $\R^4$ and
+then projects stereographically. His six forms also give a linear code with six features, as Section~\ref{sec:rot} explains.
 Closest to Theorem~\ref{thm:five} is work on matrix recovery: Xu~\cite{xu}, following Vinzant~\cite{vinzant}, found by
 computer search six linear measurements that separate symmetric rank-one $4\times4$ matrices and eleven that separate all
 rank-one $4\times 4$ matrices. Section~\ref{sec:rot} makes the connection precise. We searched arXiv and the web in
-December 2026 and found neither the floor nor a five-feature linear code for $\SO(3)$. We
-could consult only a bibliographic listing of~\cite{hopf}, so we cannot exclude that a related linear statement is known.
+December 2026 and found neither the floor nor a five-feature linear code for $\SO(3)$. Hopf's paper does not mention rotations, and its passage from six
+dimensions to five is not linear in the entries of the rotation matrix.
 
 \section{The error floor}
 
@@ -291,8 +292,11 @@ the points of $\R^4$ up to sign.
 If they agree at $p$ and $q$, then $\|p\|=\|q\|$. If this is not zero, Theorem~\ref{thm:five} applies to $p/\|p\|$ and $q/\|q\|$.
 \end{proof}
 
-So $F$ also gives a small explicit instance, with a proof by hand, of the statement for which Xu's six measurements~\cite[Theorem~4.2]{xu} were verified by computer algebra.
-That statement does not imply Theorem~\ref{thm:five}, because six general quadratic forms need not contain $\|p\|^2$ in their span.
+That six quadratic forms can separate the points of $\R^4$ up to sign is not new. Hopf's system~\cite{hopf} does it: with $z_1=p_1+ip_2$ and $z_2=p_3+ip_4$, take the real and
+imaginary parts of $z_1^2$, $2z_1z_2$ and $z_2^2$, which determine $(z_1,z_2)$ up to sign. Xu's six measurements~\cite[Theorem~4.2]{xu}, verified by computer algebra, are another example.
+Neither statement implies Theorem~\ref{thm:five}, because six such forms need not contain $\|p\|^2$ in their span. Hopf's forms do not: each has trace zero, while $\|p\|^2$ has trace four.
+Quadratic forms of trace zero are, on unit quaternions, linear functions of the entries of $R(p)$. So Hopf's system is a linear code for $\SO(3)$ with six features, and
+Corollary~\ref{cor:phase} adds that $\|p\|^2$ can be one of the six forms, which is what saves a feature.
 
 \paragraph{Noise.} By Lemma~\ref{lem:diff} and compactness, the codes form an open set, and each code has a positive \emph{margin} $\mu(F)=\min\|F(A)\|/\|A\|$, where $A$ runs over the matrices
 with singular values $(\sigma,\sigma,0)$. If $\hat R$ is a rotation whose code is nearest to $F(R)+\eta$, then $\|\hat R-R\|\le2\|\eta\|/\mu(F)$. Table~\ref{tab:noise}
@@ -464,6 +468,10 @@ Appendix~\ref{app:lean} compares the hypotheses with those in the paper. Not for
 
 \section*{Code and data}
 The archive \archivedoi{} contains the Lean project, the scripts for all numerical statements and their output.
+
+\section*{Changes in version 2}
+Version 1 (\url{https://doi.org/10.5281/zenodo.25750241}) said that Hopf's paper~\cite{hopf} could be consulted only through a bibliographic listing. We have now read a scanned copy. The related work
+in the introduction and the discussion after Corollary~\ref{cor:phase} credit it. The theorems, the proofs, the Lean code and the numerical results are unchanged.
 
 \section*{Use of AI, and what has been checked}
 The mathematics, the Lean code, the programs and the text of this paper were produced by Claude, an AI model by

@@ -1,6 +1,6 @@
 # Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations
 
-**[Read the preprint (PDF)](preprint.pdf)** · [Preprint DOI](https://doi.org/10.5281/zenodo.25750241) · [Software DOI](https://doi.org/10.5281/zenodo.25765346)
+**[Read the preprint (PDF)](preprint.pdf)** · [Preprint DOI, version 2](https://doi.org/10.5281/zenodo.25800105) · [All versions](https://doi.org/10.5281/zenodo.25750240) · [Software DOI](https://doi.org/10.5281/zenodo.25765346)
 
 **Anup Kumar** · [ORCID 0009-0006-0409-2784](https://orcid.org/0009-0006-0409-2784) · [Google Scholar](https://scholar.google.com/citations?user=2La1zGoAAAAJ) · [Research homepage](https://akz4ol.github.io/research/)
 
@@ -67,7 +67,7 @@ Some searches stop after a fixed time, so their results depend on the computer.
 
 ## Questions and corrections
 
-Please [open an issue](https://github.com/akz4ol/autoencoder-floors/issues) with a counterexample, a gap in a proof on paper, or earlier work that contains one of the results. Hopf's 1940 paper on Euclidean models of projective spaces is the first place to look for the five-feature code, and we have not been able to read it.
+Please [open an issue](https://github.com/akz4ol/autoencoder-floors/issues) with a counterexample, a gap in a proof on paper, or earlier work that contains one of the results. Version 2 of the paper credits [Hopf's 1940 paper](https://ngzh.ch/wp-content/uploads/2024/08/85BB32_31.pdf) on Euclidean models of projective spaces, whose six quadratic forms give a linear code for rotations with six features. The theorems, the proofs and the Lean code are the same as in version 1.
 
 ## AI assistance
 
@@ -75,6 +75,6 @@ The mathematics, the Lean code, the programs and the text were produced by Claud
 
 ## Citation and licences
 
-Kumar, Anup (2026). *Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations* (1.0.0). Zenodo. [doi:10.5281/zenodo.25750241](https://doi.org/10.5281/zenodo.25750241).
+Kumar, Anup (2026). *Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations* (2.0.0). Zenodo. [doi:10.5281/zenodo.25800105](https://doi.org/10.5281/zenodo.25800105).
 
 The manuscript (`preprint.pdf`, `paper/`) is © 2026 Anup Kumar, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Everything else is licensed under the [Apache License 2.0](LICENSE) and has its own [software DOI](https://doi.org/10.5281/zenodo.25765346).
